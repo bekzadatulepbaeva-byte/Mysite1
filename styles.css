@@ -1,0 +1,57 @@
+/* external stylesheet-refer them to all 3 webpages */
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: #f2f2f2; 
+    color: #222;
+    margin: 0; 
+}
+
+.container {
+    width: 720px;
+    max-width: 95%;
+    margin: 12px auto; 
+    background: white;
+    border: 1px solid #222;
+    padding: 12px; 
+}
+
+nav .menu-link {
+padding: 6px 10px;
+border: 1px solid #222;
+color: #222;
+}
+
+#active {
+text-decoration: underline;
+}
+
+nav .link {
+    margin-right: 10px;
+}
+
+ul {
+    list-style-type: square;
+}
+
+img[alt="My School"] {
+        border: 2px dotted #222;
+}
+
+.fitimg {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border: 1px solid #999;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #777;
+    padding: 6px;
+}
